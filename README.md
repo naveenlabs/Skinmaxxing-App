@@ -1,27 +1,36 @@
 <div align="center">
 
-# Skinmaxxing
+<img src="docs/images/banner.svg" width="100%" alt="Skinmaxxing — an AM/PM routine tracker that never rewrites your history" />
+
+<br />
+
+<a href="https://skinmaxxing.netlify.app"><img src="https://img.shields.io/badge/Open_the_app-skinmaxxing.netlify.app-F3C98C?style=for-the-badge&labelColor=17100C" alt="Open the app" /></a>
+
+![React](https://img.shields.io/badge/React-18-17100C?style=flat-square&logo=react&logoColor=F3C98C&labelColor=0A0705)
+![Vite](https://img.shields.io/badge/Vite-6-17100C?style=flat-square&logo=vite&logoColor=F3C98C&labelColor=0A0705)
+![Supabase](https://img.shields.io/badge/Supabase-Postgres_·_Auth-17100C?style=flat-square&logo=supabase&logoColor=F3C98C&labelColor=0A0705)
+![PWA](https://img.shields.io/badge/PWA-installable-17100C?style=flat-square&logo=pwa&logoColor=A8BEDC&labelColor=0A0705)
+![Offline](https://img.shields.io/badge/offline-first-17100C?style=flat-square&logoColor=A8BEDC&labelColor=0A0705)
+![Tests](https://img.shields.io/badge/tests-285%20passing-17100C?style=flat-square&logo=playwright&logoColor=A8BEDC&labelColor=0A0705)
 
 **A skincare routine tracker that treats your history as a record, not a scoreboard.**
 
 Track an AM/PM routine, the products on your shelf, and progress photos over months —
 on your phone, offline, with or without an account.
 
-[**Open the app →**](https://skinmaxxing.netlify.app)
-
-![React](https://img.shields.io/badge/React-18-1f2937?logo=react&logoColor=61dafb)
-![Vite](https://img.shields.io/badge/Vite-6-1f2937?logo=vite&logoColor=ffd028)
-![Supabase](https://img.shields.io/badge/Supabase-1f2937?logo=supabase&logoColor=3ecf8e)
-![PWA](https://img.shields.io/badge/PWA-installable-1f2937)
-![Tests](https://img.shields.io/badge/tests-285%20passing-1f2937)
-
 <br />
 
-<img src="docs/images/routine.png" width="290" alt="Routine — today's AM and PM checklist with completion ring and streak" />
+<img src="docs/images/showcase.webp" width="100%" alt="A tour of the app: Routine, Shelf, Insights and Journey" />
+
+<sub>A live tour of the app running locally as a guest, using the seeded 150-day dataset from <code>scripts/audit/seed.mjs</code>.</sub>
+
+<br /><br />
+
+<img src="docs/images/routine.png" width="270" alt="Routine — today's AM and PM checklist with completion ring and streak" />
 &nbsp;
-<img src="docs/images/insights.png" width="290" alt="Insights — consistency, streaks and six-month trend" />
+<img src="docs/images/insights.png" width="270" alt="Insights — consistency, streaks and six-month trend" />
 &nbsp;
-<img src="docs/images/shelf.png" width="290" alt="Shelf — the product catalogue grouped by category" />
+<img src="docs/images/shelf.png" width="270" alt="Shelf — the product catalogue grouped by category" />
 
 </div>
 
@@ -114,6 +123,16 @@ they actually did — and photographic evidence of whether it worked.
 
 No state-management library, no component library, no CSS framework — the design system
 is ~400 lines in `components/primitives.jsx`.
+
+---
+
+## Design
+
+<img src="docs/images/palette.svg" width="100%" alt="The palette: umber ink, gold for morning, moonlight for night, rose for warnings" />
+
+The app runs a deliberate **dual temperature**: gold for the morning routine, moonlight for
+the night one, on a warm umber base. That mirrors the AM/PM split the product is built
+around. Headings are set in Instrument Serif and everything else in Plus Jakarta Sans.
 
 ---
 
